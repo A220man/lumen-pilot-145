@@ -10,8 +10,12 @@ continue-implementation
 
 ### continue-implementation — Continue implementation and resolve known failures
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
+
+Implementation: `src/lumen_pilot/pipeline/process_query.py: Added conditional check `if resp_messages:` before accessing `resp_messages[-1]` to prevent IndexError when resp_messages is empty`
+
+Tests: `tests/test_process_query.py: 3 tests pass (empty resp_messages, non-empty resp_messages, special query)`
 
